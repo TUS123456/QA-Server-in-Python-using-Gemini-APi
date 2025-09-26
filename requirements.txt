@@ -1,0 +1,5 @@
+﻿fastapi
+uvicorn[standard]
+llama-index
+pydantic
+llama-index-readers-file
